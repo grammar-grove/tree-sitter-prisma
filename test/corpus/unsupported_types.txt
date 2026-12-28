@@ -1,0 +1,47 @@
+========================
+Unsupported field types
+========================
+
+model Place {
+  id   Int
+  geom Unsupported("geometry")
+  ring Unsupported("circle")?
+  areas Unsupported("polygon")[]
+  link Unsupported
+}
+
+---
+
+(source_file
+  (model_block
+    (identifier)
+    (model_field
+      (identifier)
+      (field_type
+        (non_null_type
+          (prisma_type))))
+    (model_field
+      (identifier)
+      (field_type
+        (non_null_type
+          (unsupported_type
+            (string)))))
+    (model_field
+      (identifier)
+      (field_type
+        (nullable_type
+          (non_null_type
+            (unsupported_type
+              (string))))))
+    (model_field
+      (identifier)
+      (field_type
+        (array_type
+          (non_null_type
+            (unsupported_type
+              (string))))))
+    (model_field
+      (identifier)
+      (field_type
+        (non_null_type
+          (identifier))))))

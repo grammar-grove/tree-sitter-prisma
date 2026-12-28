@@ -457,7 +457,41 @@
         },
         {
           "type": "SYMBOL",
+          "name": "unsupported_type"
+        },
+        {
+          "type": "SYMBOL",
           "name": "identifier"
+        },
+        {
+          "type": "ALIAS",
+          "content": {
+            "type": "STRING",
+            "value": "Unsupported"
+          },
+          "named": true,
+          "value": "identifier"
+        }
+      ]
+    },
+    "unsupported_type": {
+      "type": "SEQ",
+      "members": [
+        {
+          "type": "STRING",
+          "value": "Unsupported"
+        },
+        {
+          "type": "STRING",
+          "value": "("
+        },
+        {
+          "type": "SYMBOL",
+          "name": "string"
+        },
+        {
+          "type": "STRING",
+          "value": ")"
         }
       ]
     },

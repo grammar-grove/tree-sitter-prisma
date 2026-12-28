@@ -49,7 +49,9 @@ module.exports = grammar({
     field_type: ($) => choice($.nullable_type, $.non_null_type, $.array_type),
     nullable_type: ($) => seq($.non_null_type, "?"),
     array_type: ($) => seq($.non_null_type, "[", "]"),
-    non_null_type: ($) => choice($.prisma_type, $.identifier),
+    non_null_type: ($) =>
+      choice($.prisma_type, $.unsupported_type, $.identifier, alias("Unsupported", $.identifier)),
+    unsupported_type: ($) => seq("Unsupported", "(", $.string, ")"),
     prisma_type: ($) => choice("String", "Boolean", "Int", "DateTime", "BigInt", "Decimal", "Float", "Json", "Bytes"),
 
     _field_array: ($) => seq("[", optional(field("fields", $._identifier_separated)), "]"),

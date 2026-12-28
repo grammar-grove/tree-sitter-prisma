@@ -1,0 +1,28 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "prisma",
+      "camelcase": "Prisma",
+      "scope": "source.prisma",
+      "path": ".",
+      "file-types": ["prisma"],
+      "highlights": "queries/highlights.scm",
+      "injection-regex": "^prisma$"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "Prisma schema grammar for tree-sitter",
+    "authors": [
+      {
+        "name": "Luma",
+        "email": "world@luma.email"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/grammar-grove/tree-sitter-prisma"
+    }
+  }
+}

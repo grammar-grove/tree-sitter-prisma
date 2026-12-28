@@ -498,6 +498,10 @@
         {
           "type": "prisma_type",
           "named": true
+        },
+        {
+          "type": "unsupported_type",
+          "named": true
         }
       ]
     }
@@ -565,6 +569,21 @@
     "type": "string_char_escape",
     "named": true,
     "fields": {}
+  },
+  {
+    "type": "unsupported_type",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": false,
+      "required": true,
+      "types": [
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
   },
   {
     "type": "value",
@@ -728,6 +747,10 @@
   },
   {
     "type": "String",
+    "named": false
+  },
+  {
+    "type": "Unsupported",
     "named": false
   },
   {
